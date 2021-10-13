@@ -1,0 +1,1 @@
+This program uses a string to determine the validity of a library card entered based on a number of required characteristics. The library card must be 10 digits long; 5 letters, 5 numbers. It must have a 1,2, or 3 for the sixth digit and 1, 2, 3, or 4 for the seventh digit This card will link a student to their school of education and their grade level
